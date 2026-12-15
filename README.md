@@ -14,7 +14,7 @@ I wanted to make a dock like this because I own an iPod and Bluetooth earbuds th
 
 ## Repository Contents
 * `Charging Dock V2.stl` & `Charging Dock V2.step` — Multi-device dock mesh and editable CAD exports
-* `Phone_Charging_Dock.stl` & `Phone Charging Stand.step` — Original first-build phone stand CAD files
+* `Phone Charging Dock.stl` , `Phone Charging Stand.step` & `Phone Charging Dock V2.f3d` — Original first-build phone stand CAD files
 * `Preview_for_V2.png` — Preview image of the CAD model
 * `README.md` — Project overview and build notes
 
