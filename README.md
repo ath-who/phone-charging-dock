@@ -21,3 +21,7 @@ I wanted to make a dock like this because I own an iPod and Bluetooth earbuds th
 ## Notes & Next Steps
 * Dimensions were measured by hand and iterated directly in Fusion rather than built from a pre-made template.
 * Test-fit tolerances and clearances on your specific cables, phone case, and 3D printer calibration before printing.
+
+
+## Extra Note
+* No AI was used
