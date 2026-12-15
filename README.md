@@ -1,6 +1,6 @@
 # Phone Charging Dock (Multi-Device Edition)
 
-![CAD Model Preview](Screenshot-2026-12-15-134028.png)
+![CAD Model Preview](Preview_for_V2.png)
 
 This is my very first CAD project, modeled in Autodesk Fusion using real measurements taken from my Redmi phone so it sits securely while charging. Since it's my first build, the angles might be a tiny bit rough around the edges, but it gets the job done and routes the cable cleanly underneath.
 
@@ -15,7 +15,7 @@ I wanted to make a dock like this because I own an iPod and Bluetooth earbuds th
 ## Repository Contents
 * `Charging Dock V2.stl` & `Charging Dock V2.step` — Multi-device dock mesh and editable CAD exports
 * `Phone_Charging_Dock.stl` & `Phone Charging Stand.step` — Original first-build phone stand CAD files
-* `Screenshot-2026-12-15-134028.png` — Preview image of the CAD model
+* `Preview_for_V2.png` — Preview image of the CAD model
 * `README.md` — Project overview and build notes
 
 ## Notes & Next Steps
